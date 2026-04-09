@@ -1,0 +1,7 @@
+{
+  "name": "web-reader-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
